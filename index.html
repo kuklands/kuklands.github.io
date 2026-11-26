@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Keep it Dank — links</title>
+  <meta name="description" content="All of Ingus’s links in one place: Keep it Dank clips, Ryodan, referrals, and Makers Toolkit.">
+  <meta name="theme-color" content="#080b09">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    @font-face {
+      font-family: "Archivo Black";
+      src: url("fonts/archivo-black.woff") format("woff");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Barlow Condensed";
+      src: url("fonts/barlow-condensed.woff") format("woff");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Barlow Condensed";
+      src: url("fonts/barlow-condensed-bold.woff") format("woff");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+
+    @font-face {
+      font-family: "Geist Mono";
+      src: url("fonts/geist-mono.woff") format("woff");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --bg: #080b09;
+      --bg-elev: #0e1610;
+      --line: rgba(57, 255, 20, 0.22);
+      --line-strong: rgba(57, 255, 20, 0.55);
+      --green: #39ff14;
+      --lime: #b6ff00;
+      --white: #f5f7f5;
+      --dim: #96a596;
+      --muted: #6e7c6e;
+      --card: #101810;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--white);
+    }
+
+    body {
+      font-family: "Barlow Condensed", "Segoe UI", sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      line-height: 1.35;
+      background-image:
+        linear-gradient(rgba(14, 22, 14, 0.9), rgba(8, 11, 9, 0.96)),
+        linear-gradient(rgba(14, 22, 14, 0.55) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(14, 22, 14, 0.55) 1px, transparent 1px);
+      background-size: auto, 80px 80px, 80px 80px;
+      background-attachment: fixed;
+    }
+
+    main {
+      width: min(430px, 100%);
+      margin: 0 auto;
+      padding: 32px 20px calc(40px + env(safe-area-inset-bottom));
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .avatar-wrap {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      padding: 3px;
+      background: radial-gradient(circle at 50% 50%, var(--green), #1a5a12 70%);
+      box-shadow: 0 0 28px rgba(57, 255, 20, 0.35);
+    }
+
+    .avatar-wrap img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+
+    h1 {
+      font-family: "Archivo Black", "Arial Black", sans-serif;
+      font-weight: 400;
+      font-size: 1.85rem;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    h1 span {
+      display: block;
+      color: var(--green);
+      text-shadow: 0 0 18px rgba(57, 255, 20, 0.45);
+      font-size: 2.15rem;
+      margin-top: 4px;
+    }
+
+    .tag {
+      margin-top: 10px;
+      color: var(--dim);
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .bio {
+      margin: 10px auto 0;
+      max-width: 28em;
+      color: var(--dim);
+      font-size: 1.05rem;
+      letter-spacing: 0.03em;
+    }
+
+    section { margin-top: 8px; }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 22px 0 12px;
+    }
+
+    .section-head h2 {
+      font-family: "Archivo Black", sans-serif;
+      font-weight: 400;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--lime);
+      white-space: nowrap;
+    }
+
+    .section-head .rule {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--line-strong), transparent);
+    }
+
+    .section-head img.mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+    }
+
+    nav { display: flex; flex-direction: column; gap: 10px; }
+
+    a.card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 64px;
+      padding: 12px 14px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    a.card:hover,
+    a.card:focus-visible {
+      border-color: var(--line-strong);
+      background: #142016;
+      box-shadow: 0 0 0 1px rgba(57, 255, 20, 0.12), 0 0 22px rgba(57, 255, 20, 0.08);
+      outline: none;
+    }
+
+    a.card:active { transform: scale(0.985); }
+
+    .icon {
+      flex: 0 0 36px;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: #182418;
+      color: var(--green);
+    }
+
+    .icon svg { width: 18px; height: 18px; fill: currentColor; }
+
+    .copy { flex: 1; min-width: 0; }
+
+    .copy .title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 7px 1px;
+      border-radius: 999px;
+      border: 1px solid rgba(182, 255, 0, 0.45);
+      color: var(--lime);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+
+    .code {
+      font-family: "Geist Mono", ui-monospace, monospace;
+      font-weight: 600;
+      font-size: 0.92em;
+      letter-spacing: 0.04em;
+      color: var(--white);
+    }
+    .copy .sub {
+      margin-top: 3px;
+      color: var(--dim);
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+    }
+
+    .arrow {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      letter-spacing: 0.03em;
+    }
+
+    footer p + p { margin-top: 6px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      a.card { transition: none; }
+      a.card:active { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="avatar-wrap">
+        <img src="avatar.png" width="400" height="400" alt="Keep it Dank logo">
+      </div>
+      <h1>Keep it <span>Dank</span></h1>
+      <p class="tag">Ingus · @Kuklands</p>
+      <p class="bio">Clips from X Spaces, Ryodan, and tools for handmade sellers.</p>
+    </header>
+
+    <section aria-labelledby="dank-heading">
+      <div class="section-head">
+        <h2 id="dank-heading">Mr. Dank</h2>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <nav>
+        <a class="card" href="https://www.youtube.com/@keepitdankclips">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.2C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 32 32 0 0 0 0 12a32 32 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.2c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.2A32 32 0 0 0 24 12a32 32 0 0 0-.5-5.8zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">YouTube</span>
+            <span class="sub">@keepitdankclips — Shorts and clips</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://x.com/Kuklands">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M18.2 2H21l-6.6 7.5L22 22h-6.8l-4.7-7.1L5.3 22H2.5l7.1-8.1L2 2h7l4.2 6.5L18.2 2zm-1.2 18h1.9L7.1 3.9H5.1L17 20z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">X</span>
+            <span class="sub">@Kuklands — Spaces and posts</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://x.com/inguaShadow">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M18.2 2H21l-6.6 7.5L22 22h-6.8l-4.7-7.1L5.3 22H2.5l7.1-8.1L2 2h7l4.2 6.5L18.2 2zm-1.2 18h1.9L7.1 3.9H5.1L17 20z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">InGuSh on X</span>
+            <span class="sub">@inguaShadow — Spaces clips</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://www.tiktok.com/@ingusmel">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14.5 3c.3 2.4 1.6 4.3 4 5v2.3c-1.4 0-2.7-.4-4-1.1v6.3A5.6 5.6 0 1 1 11 10.1v2.5a3.1 3.1 0 1 0 2.2 3V3h1.3z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">TikTok</span>
+            <span class="sub">@ingusmel — community and Ryodan clips</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://ryodan.io">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2 4 6.5v11L12 22l8-4.5v-11L12 2zm0 2.2 5.8 3.3v.9L12 11.7 6.2 8.4v-.9L12 4.2zM6.2 10.3l4.6 2.6v6.4l-4.6-2.6v-6.4zm6.2 9v-6.4l4.6-2.6v6.4L12.4 19.3z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">Ryodan</span>
+            <span class="sub">Community site — not an official channel</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://gomining.com/?ref=8RK0NXL">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13.2 2.1c.4-.3.9 0 .9.5V7h3.4c.6 0 .9.7.5 1.1l-8.6 9.5c-.4.4-1.1 0-.9-.6l1.2-4.8H6.5c-.6 0-.9-.7-.5-1.1L13.2 2.1zM5 18.5h8.2v1.8H5v-1.8zm10 0H19v1.8h-4v-1.8z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">GoMining <span class="pill">Referral</span></span>
+            <span class="sub">You get up to +5% power. I may earn a royalty. Code <span class="code">8RK0NXL</span></span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://fomo.family/r/ingua">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 6h11l-3.2-3.2 1.4-1.4L22 7.2 16.2 13l-1.4-1.4L18 8.5H7V6zm10 12H6l3.2 3.2-1.4 1.4L2 16.8 7.8 11l1.4 1.4L6 15.5h11V18z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">fomo <span class="pill">Referral</span></span>
+            <span class="sub">You get 10% off the standard fee. I may earn a share of fees</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </section>
+
+    <section aria-labelledby="mt-heading">
+      <div class="section-head">
+        <img class="mark" src="makers-toolkit.png" width="160" height="160" alt="">
+        <h2 id="mt-heading">Makers Toolkit</h2>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <nav>
+        <a class="card" href="https://payhip.com/MakersToolkit">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 9.5 5.2 4h13.6L21 9.5V11h-1v8.2A1.8 1.8 0 0 1 18.2 21H5.8A1.8 1.8 0 0 1 4 19.2V11H3V9.5zM6.1 6 4.8 9.5h14.4L17.9 6H6.1zM6 11v8h5v-5h2v5h5v-8H6z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">Shop</span>
+            <span class="sub">Pricing, trackers and planners for makers</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://payhip.com/b/qYKr9">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 2h8a2 2 0 0 1 2 2v1h1.8A1.2 1.2 0 0 1 21 6.2v14.6A1.2 1.2 0 0 1 19.8 22H4.2A1.2 1.2 0 0 1 3 20.8V6.2A1.2 1.2 0 0 1 4.2 5H6V4a2 2 0 0 1 2-2zm0 2v1h8V4H8zm1.3 9.3-1.8-1.8-1.4 1.4 3.2 3.2 6.2-6.2-1.4-1.4-4.8 4.8z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">Free packing checklist</span>
+            <span class="sub">Pay what you want, including €0</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://www.fiverr.com/makerstoolkit/create-a-custom-spreadsheet-for-your-handmade-business">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v14h14V5H5zm2 2h4v4H7V7zm5 0h5v2h-5V7zm0 3h5v2h-5v-2zM7 13h4v4H7v-4zm5 1h5v2h-5v-2zm0 3h5v2h-5v-2z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">Fiverr</span>
+            <span class="sub">Custom spreadsheet for your handmade business</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="card" href="https://www.pinterest.com/makerstoolkit/">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.5s-.3-.7-.3-1.6c0-1.5.9-2.6 2-2.6 1 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.7-.3 1.1.5 2 1.6 2 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.2-3.8-3.1 0-5 2.3-5 4.8 0 .9.3 1.5.7 2l.2.2c0 .10.0.1.4.6H8.5C8 13.3 7.6 12 7.6 10.8c0-2.9 2.4-6.4 7.2-6.4 3.8 0 6.3 2.8 6.3 5.7 0 3.9-2.2 6.8-5.4 6.8-1.1 0-2.1-.6-2.4-1.3l-.7 2.5c-.2.9-.8 2-1.2 2.7A10 10 0 1 0 12 2z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">Pinterest</span>
+            <span class="sub">@makerstoolkit</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </section>
+
+    <footer>
+      <p>Referral links are labelled. Not financial advice. You can lose money.</p>
+    </footer>
+  </main>
+</body>
+</html>
