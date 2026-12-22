@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Keep it Dank — links</title>
-  <meta name="description" content="All of Ingus’s links in one place: Keep it Dank clips, Ryodan, referrals, and Makers Toolkit.">
+  <meta name="description" content="All of Ingus’s links in one place: Web3 services, Keep it Dank clips, Ryodan, referrals, and Makers Toolkit.">
   <meta name="theme-color" content="#080b09">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -193,6 +193,24 @@
 
     a.card:active { transform: scale(0.985); }
 
+    a.card-featured {
+      align-items: flex-start;
+      min-height: 88px;
+      padding: 16px 14px;
+      border-color: var(--line-strong);
+      background:
+        radial-gradient(circle at 0% 0%, rgba(57, 255, 20, 0.16), transparent 55%),
+        #122014;
+      box-shadow: 0 0 24px rgba(57, 255, 20, 0.1);
+    }
+
+    a.card-featured .icon {
+      background: #1d3318;
+      color: var(--lime);
+    }
+
+    a.card-featured .title { font-size: 1.28rem; }
+
     .icon {
       flex: 0 0 36px;
       width: 36px;
@@ -263,6 +281,11 @@
 
     footer p + p { margin-top: 6px; }
 
+    footer a {
+      display: inline-block;
+      padding: 8px 4px;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       a.card { transition: none; }
       a.card:active { transform: none; }
@@ -279,6 +302,25 @@
       <p class="tag">Ingus · @Kuklands</p>
       <p class="bio">Clips from X Spaces, Ryodan, and tools for handmade sellers.</p>
     </header>
+
+    <section aria-labelledby="hire-heading">
+      <div class="section-head">
+        <h2 id="hire-heading">Hire me</h2>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <nav>
+        <a class="card card-featured" href="services/">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-6.2L9 20.2V16H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm3 4v2h10V9H7zm0 4v2h7v-2H7z"/></svg>
+          </span>
+          <span class="copy">
+            <span class="title">Web3 services <span class="pill">Now booking</span></span>
+            <span class="sub">X Space posters, clips, and community management — starter rates</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </section>
 
     <section aria-labelledby="dank-heading">
       <div class="section-head">
@@ -430,6 +472,7 @@
     </section>
 
     <footer>
+      <p><a href="services/" style="color: inherit;">Web3 services &amp; portfolio</a></p>
       <p>Referral links are labelled. Not financial advice. You can lose money.</p>
     </footer>
   </main>

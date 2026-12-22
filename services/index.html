@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Web3 Visuals, Space Clips &amp; Community Growth — Ingus @Kuklands</title>
+  <meta name="description" content="X Space posters, short-form clips, and multilingual Web3 community management by Ingus (@Kuklands). Starter rates in USD/USDC. DM on X to book.">
+  <meta name="theme-color" content="#080b09">
+  <meta property="og:title" content="Web3 Visuals, Space Clips &amp; Community Growth — Ready to Ship">
+  <meta property="og:description" content="Custom X Space posters, captioned clips, and hands-on community management. Book Ingus (@Kuklands) on X.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kuklands.github.io/services/">
+  <meta property="og:image" content="https://kuklands.github.io/services/assets/kuklands-youtube-banner.jpg">
+  <link rel="canonical" href="https://kuklands.github.io/services/">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <style>
+    @font-face {
+      font-family: "Archivo Black";
+      src: url("../fonts/archivo-black.woff") format("woff");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Barlow Condensed";
+      src: url("../fonts/barlow-condensed.woff") format("woff");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Barlow Condensed";
+      src: url("../fonts/barlow-condensed-bold.woff") format("woff");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist Mono";
+      src: url("../fonts/geist-mono.woff") format("woff");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #080b09;
+      --bg-elev: #0e1610;
+      --line: rgba(57, 255, 20, 0.22);
+      --line-strong: rgba(57, 255, 20, 0.55);
+      --green: #39ff14;
+      --lime: #b6ff00;
+      --white: #f5f7f5;
+      --dim: #96a596;
+      --muted: #6e7c6e;
+      --card: #101810;
+      --radius: 16px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    html, body {
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--white);
+    }
+
+    body {
+      font-family: "Barlow Condensed", "Segoe UI", sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      line-height: 1.4;
+      background-image:
+        linear-gradient(rgba(14, 22, 14, 0.9), rgba(8, 11, 9, 0.96)),
+        linear-gradient(rgba(14, 22, 14, 0.55) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(14, 22, 14, 0.55) 1px, transparent 1px);
+      background-size: auto, 80px 80px, 80px 80px;
+      background-attachment: fixed;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: var(--green); }
+
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -48px;
+      z-index: 80;
+      padding: 8px 12px;
+      background: var(--green);
+      color: #041004;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    .skip:focus { top: 12px; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header.site {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 11, 9, 0.82);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: inherit;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+    }
+
+    .brand strong {
+      display: block;
+      font-family: "Archivo Black", sans-serif;
+      font-weight: 400;
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .brand span span {
+      display: block;
+      color: var(--dim);
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 18px;
+    }
+
+    .nav-links a {
+      color: var(--dim);
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      padding: 10px 2px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible { color: var(--white); outline: none; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 2px;
+    }
+
+    .btn:active { transform: scale(0.985); }
+
+    .btn-primary {
+      background: var(--green);
+      color: #041004;
+      box-shadow: 0 0 22px rgba(57, 255, 20, 0.28);
+    }
+
+    .btn-primary:hover { background: #6dff4d; }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--line-strong);
+    }
+
+    .btn-ghost:hover {
+      background: #142016;
+      border-color: var(--green);
+    }
+
+    .btn-sm { min-height: 40px; padding: 8px 12px; font-size: 0.95rem; }
+
+    .hero {
+      padding: 36px 0 28px;
+      display: grid;
+      gap: 28px;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--lime);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      margin-bottom: 14px;
+    }
+
+    .kicker::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+    }
+
+    h1 {
+      font-family: "Archivo Black", "Arial Black", sans-serif;
+      font-weight: 400;
+      font-size: clamp(2rem, 6vw, 3.4rem);
+      letter-spacing: 0.02em;
+      line-height: 1.05;
+      text-transform: uppercase;
+      max-width: 16ch;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--green);
+      text-shadow: 0 0 18px rgba(57, 255, 20, 0.4);
+    }
+
+    .lede {
+      margin-top: 16px;
+      max-width: 38em;
+      color: var(--dim);
+      font-size: 1.2rem;
+      letter-spacing: 0.03em;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .hero-visual {
+      display: none;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .hero-visual figure {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 0 28px rgba(57, 255, 20, 0.08);
+    }
+
+    .hero-visual .poster {
+      grid-column: 1 / -1;
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 12px;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      background: #070907;
+    }
+
+    .hero-visual .poster img { aspect-ratio: 9 / 16; width: 100%; }
+    .hero-visual figure:not(.poster) img { aspect-ratio: 16 / 9; }
+
+    .hero-visual figcaption {
+      padding: 8px 10px 10px;
+      color: var(--dim);
+      font-size: 0.92rem;
+    }
+
+    .strip {
+      display: grid;
+      gap: 10px;
+      padding: 8px 0 28px;
+    }
+
+    .chip {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .chip strong {
+      display: block;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+    }
+
+    .chip span {
+      color: var(--dim);
+      font-size: 0.98rem;
+    }
+
+    section.block { padding: 18px 0 36px; scroll-margin-top: 80px; }
+    #book { scroll-margin-top: 80px; }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-family: "Archivo Black", sans-serif;
+      font-weight: 400;
+      font-size: clamp(1.35rem, 3vw, 1.8rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .section-head p {
+      color: var(--dim);
+      max-width: 36em;
+      font-size: 1.08rem;
+    }
+
+    .eyebrow {
+      color: var(--lime);
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      margin-bottom: 6px;
+    }
+
+    .cards {
+      display: grid;
+      gap: 14px;
+    }
+
+    .service {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+
+    .service:hover { border-color: var(--line-strong); }
+
+    .service h3 {
+      font-family: "Archivo Black", sans-serif;
+      font-weight: 400;
+      font-size: 1.15rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .price {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      margin: 10px 0 12px;
+      color: var(--green);
+      font-family: "Geist Mono", ui-monospace, monospace;
+      font-weight: 600;
+      font-size: 0.92rem;
+      letter-spacing: 0.02em;
+    }
+
+    .service p { color: var(--dim); font-size: 1.08rem; }
+
+    .service ul {
+      margin: 12px 0 16px;
+      padding-left: 1.1em;
+      color: var(--white);
+      font-size: 1.05rem;
+    }
+
+    .service li + li { margin-top: 4px; }
+
+    .service .meta {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 14px;
+    }
+
+    .service-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .note {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .shot {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #070907;
+      border-radius: 14px;
+      overflow: hidden;
+      padding: 0;
+      color: inherit;
+      text-align: left;
+      cursor: zoom-in;
+      display: flex;
+      flex-direction: column;
+      font: inherit;
+    }
+
+    .shot:hover,
+    .shot:focus-visible {
+      border-color: var(--line-strong);
+      outline: none;
+      box-shadow: 0 0 0 1px rgba(57, 255, 20, 0.12), 0 0 22px rgba(57, 255, 20, 0.08);
+    }
+
+    .shot .frame {
+      display: grid;
+      place-items: center;
+      background: #070907;
+    }
+
+    .shot.portrait .frame { aspect-ratio: 9 / 16; }
+    .shot.landscape { grid-column: 1 / -1; }
+    .shot.landscape .frame { aspect-ratio: 16 / 9; }
+
+    .shot img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .shot .cap {
+      padding: 10px 12px 12px;
+      background: var(--card);
+    }
+
+    .shot .cap strong {
+      display: block;
+      font-size: 1.02rem;
+      letter-spacing: 0.03em;
+    }
+
+    .shot .cap span {
+      color: var(--dim);
+      font-size: 0.95rem;
+    }
+
+    .why {
+      display: grid;
+      gap: 12px;
+    }
+
+    .why article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .why h3 {
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .why p { color: var(--dim); font-size: 1.05rem; }
+
+    .book {
+      background:
+        radial-gradient(circle at 10% 0%, rgba(57, 255, 20, 0.12), transparent 42%),
+        var(--bg-elev);
+      border: 1px solid var(--line-strong);
+      border-radius: 20px;
+      padding: 22px 18px;
+    }
+
+    .book h2 {
+      font-family: "Archivo Black", sans-serif;
+      font-weight: 400;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .book > p { margin-top: 10px; color: var(--dim); font-size: 1.12rem; max-width: 40em; }
+
+    .channels {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .channel {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .channel strong { display: block; font-size: 1.1rem; }
+    .channel span { color: var(--dim); }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(20px);
+      background: #142016;
+      color: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 8px 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 70;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer.site {
+      padding: 28px 0 calc(32px + env(safe-area-inset-bottom));
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+    }
+
+    footer.site a {
+      color: var(--dim);
+      display: inline-block;
+      padding: 8px 0;
+    }
+    footer.site p + p { margin-top: 8px; }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      background: rgba(4, 6, 5, 0.97);
+      padding: 16px;
+    }
+
+    .lightbox.open { display: grid; place-items: center; }
+
+    .lightbox-inner {
+      width: min(980px, 100%);
+      max-height: calc(100vh - 32px);
+      display: grid;
+      gap: 10px;
+      justify-items: center;
+    }
+
+    .lightbox img {
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      max-height: calc(100vh - 140px);
+      margin: 0 auto;
+      object-fit: contain;
+      background: #050705;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lightbox-bar p { color: var(--dim); }
+
+    .lightbox-nav { display: flex; gap: 8px; }
+
+    @media (min-width: 760px) {
+      .nav-links { display: flex; }
+      .hero {
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+        padding-top: 52px;
+      }
+      .hero-visual { display: grid; }
+      .hero-visual .poster {
+        grid-column: auto;
+        grid-row: auto;
+      }
+      .hero-visual .poster img {
+        max-height: none;
+        width: 100%;
+      }
+      .strip { grid-template-columns: repeat(4, 1fr); }
+      .cards { grid-template-columns: repeat(3, 1fr); }
+      .gallery { grid-template-columns: 1fr 1fr; }
+      .shot.landscape { grid-column: span 2; }
+      .why { grid-template-columns: 1fr 1fr; }
+      .channels { grid-template-columns: 1fr 1fr; }
+      .book { padding: 28px; }
+    }
+
+    @media (min-width: 980px) {
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .shot.portrait {
+        grid-column: span 1;
+        width: min(100%, 360px);
+        justify-self: center;
+      }
+      .shot.landscape { grid-column: span 1; }
+      .shot.landscape:last-child { grid-column: 1 / -1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .toast { transition: none; }
+      .btn:active { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="https://kuklands.github.io/">
+        <img src="../avatar.png" width="36" height="36" alt="">
+        <span>
+          <strong>Ingus 🥷</strong>
+          <span>@Kuklands · Web3 services</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Page">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#book">Book</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://x.com/Kuklands" rel="noopener noreferrer">DM on X</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <p class="kicker">Available for Web3 projects</p>
+        <h1>Web3 Visuals, Space Clips &amp; Community Growth — <em>Ready to Ship</em></h1>
+        <p class="lede">Custom X Space posters, captioned short-form clips, and hands-on community management. Built by a crypto-native operator who already lives in Spaces, Discord, and the feed.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://x.com/Kuklands" rel="noopener noreferrer">DM @Kuklands on X</a>
+          <button class="btn btn-ghost" type="button" data-copy="@inguada">Copy Discord @inguada</button>
+        </div>
+        <p class="hero-meta">
+          <span>Europe · EN / DE / RU / LV</span>
+          <span>USDC · SOL · EUR</span>
+          <span>Starter rates, flexible retainers</span>
+        </p>
+      </div>
+      <div class="hero-visual">
+        <figure class="poster">
+          <img src="assets/say-something-477-web3-adoption.jpg" width="720" height="1280" alt="Say Something #477 X Space poster">
+          <figcaption>Say Something #477 · 9:16 Space poster</figcaption>
+        </figure>
+        <div class="hero-side">
+          <figure>
+            <img src="assets/hyperspaces-31.jpg" width="1280" height="720" alt="HyperSpaces #31 X Space poster">
+          </figure>
+          <figure>
+            <img src="assets/kuklands-zk-short.jpg" width="1280" height="720" alt="Kuklands zero-knowledge short promo visual">
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap strip" aria-label="Verified track record">
+      <div class="chip">
+        <strong>Danketsu CM</strong>
+        <span>Involved since 2022 · Community Manager since 2024</span>
+      </div>
+      <div class="chip">
+        <strong>Midnight Nightforce</strong>
+        <span>Ambassador (Bravo)</span>
+      </div>
+      <div class="chip">
+        <strong>Ryodan Pioneers Unit</strong>
+        <span>Member</span>
+      </div>
+      <div class="chip">
+        <strong>Multi-chain native</strong>
+        <span>ETH · Polygon · Base · Abstract · Cardano · Bitcoin</span>
+      </div>
+    </div>
+
+    <section class="wrap block" id="services" aria-labelledby="services-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Packages</p>
+          <h2 id="services-heading">Three ways to ship</h2>
+        </div>
+        <p>Clear starter scope. Prices are starting rates in USD/USDC. Retainers and custom scopes on request.</p>
+      </div>
+
+      <div class="cards">
+        <article class="service">
+          <h3>X Space Posters &amp; Event Visuals</h3>
+          <p class="price"><span>From $25 / poster</span><span>$80 / 4-poster weekly pack</span></p>
+          <p>Custom high-impact promo posters tailored to your Space topic, host/guest PFPs, and community vibe.</p>
+          <ul>
+            <li>9:16 vertical or 16:9 X feed layouts</li>
+            <li>Host, guest, date, and CTA baked in</li>
+            <li>Weekly pack for recurring Spaces</li>
+          </ul>
+          <p class="meta">Turnaround: 24 hours for a standard poster.</p>
+          <div class="service-actions">
+            <a class="btn btn-primary btn-sm" href="https://x.com/Kuklands" rel="noopener noreferrer">Book / DM on X</a>
+            <button class="btn btn-ghost btn-sm" type="button" data-copy="@inguada">Copy Discord</button>
+          </div>
+        </article>
+
+        <article class="service">
+          <h3>X Space Clipping &amp; Short-Form</h3>
+          <p class="price"><span>From $35 / clip</span><span>$120 / 4-clip Space pack</span></p>
+          <p>Live X Spaces and Web3 streams turned into punchy, captioned vertical clips for X, YouTube Shorts, and TikTok.</p>
+          <ul>
+            <li>Captioned 9:16 clips, ready to post</li>
+            <li>Optional thumbnail or X promo graphic</li>
+            <li>4-clip pack from a single Space</li>
+          </ul>
+          <p class="meta">Turnaround: typically 24–48 hours after the Space.</p>
+          <div class="service-actions">
+            <a class="btn btn-primary btn-sm" href="https://x.com/Kuklands" rel="noopener noreferrer">Book / DM on X</a>
+            <button class="btn btn-ghost btn-sm" type="button" data-copy="@inguada">Copy Discord</button>
+          </div>
+        </article>
+
+        <article class="service">
+          <h3>Web3 Community &amp; Social Management</h3>
+          <p class="price"><span>From $300 / month</span><span>Part-time retainer</span></p>
+          <p>Hands-on X presence, Discord moderation and engagement, Space co-hosting and promo coordination, plus regular community updates.</p>
+          <ul>
+            <li>X posting, replies, and Space promo</li>
+            <li>Discord moderation and engagement</li>
+            <li>Multilingual: EN / DE / RU / LV</li>
+          </ul>
+          <p class="meta">Custom scope on request. Flexible retainers.</p>
+          <div class="service-actions">
+            <a class="btn btn-primary btn-sm" href="https://x.com/Kuklands" rel="noopener noreferrer">Book / DM on X</a>
+            <button class="btn btn-ghost btn-sm" type="button" data-copy="@inguada">Copy Discord</button>
+          </div>
+        </article>
+      </div>
+      <p class="note">Starter pricing is a floor, not a locked quote. Final scope depends on volume, revisions, and whether you want a weekly pack or monthly retainer. Pay in USDC, SOL, or EUR.</p>
+    </section>
+
+    <section class="wrap block" id="work" aria-labelledby="work-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="work-heading">Recent visuals</h2>
+        </div>
+        <p>Real posters and channel art. Click any piece to open a full preview. Vertical 9:16 and landscape 16:9 keep their native ratios.</p>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <button class="shot portrait" type="button" data-index="0">
+          <span class="frame">
+            <img src="assets/say-something-477-web3-adoption.jpg" width="720" height="1280" alt="Custom 9:16 X Space promo poster for Say Something #477: Web3 Adoption, hosted by @MrGreenity" loading="lazy">
+          </span>
+          <span class="cap">
+            <strong>Say Something #477</strong>
+            <span>9:16 Space poster · @MrGreenity</span>
+          </span>
+        </button>
+        <button class="shot portrait" type="button" data-index="1">
+          <span class="frame">
+            <img src="assets/say-something-space.jpg" width="720" height="1280" alt="Custom 9:16 X Space promo poster for Say Something Space, hosted by @MrGreenity" loading="lazy">
+          </span>
+          <span class="cap">
+            <strong>Say Something Space</strong>
+            <span>9:16 Space poster · @MrGreenity</span>
+          </span>
+        </button>
+        <button class="shot landscape" type="button" data-index="2">
+          <span class="frame">
+            <img src="assets/hyperspaces-31.jpg" width="1280" height="720" alt="Custom X Space promo poster for HyperSpaces #31, hosted by @hyperstrike and co-hosted by @MrGreenity" loading="lazy">
+          </span>
+          <span class="cap">
+            <strong>HyperSpaces #31</strong>
+            <span>16:9 Space poster · @hyperstrike &amp; @MrGreenity</span>
+          </span>
+        </button>
+        <button class="shot landscape" type="button" data-index="3">
+          <span class="frame">
+            <img src="assets/kuklands-zk-short.jpg" width="1280" height="720" alt="16:9 X promotional visual for @Kuklands Web3 and Zero-Knowledge Shorts" loading="lazy">
+          </span>
+          <span class="cap">
+            <strong>Zero-Knowledge Shorts promo</strong>
+            <span>16:9 X visual · @Kuklands</span>
+          </span>
+        </button>
+        <button class="shot landscape" type="button" data-index="4">
+          <span class="frame">
+            <img src="assets/kuklands-youtube-banner.jpg" width="1920" height="1080" alt="Channel banner design for @Kuklands" loading="lazy">
+          </span>
+          <span class="cap">
+            <strong>@Kuklands channel banner</strong>
+            <span>YouTube / channel art · Web3, ZK privacy, wallet safety</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="wrap block" id="why" aria-labelledby="why-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Why work with me</p>
+          <h2 id="why-heading">Verified Web3 track record</h2>
+        </div>
+        <p>No invented clients or metrics. Just the rooms, roles, and languages I actually work in.</p>
+      </div>
+      <div class="why">
+        <article>
+          <h3>Community operator, not a tourist</h3>
+          <p>Community Manager of Danketsu (involved since 2022, CM since 2024), Midnight Nightforce Ambassador (Bravo), and a member of Ryodan’s Pioneers Unit.</p>
+        </article>
+        <article>
+          <h3>Spaces-native visuals and clips</h3>
+          <p>I design X Space posters and cut short-form clips for the same feeds I post on: <a href="https://www.youtube.com/@Kuklands" rel="noopener noreferrer">@Kuklands</a> and <a href="https://www.youtube.com/@keepitdankclips" rel="noopener noreferrer">@keepitdankclips</a>.</p>
+        </article>
+        <article>
+          <h3>Four languages, EU hours</h3>
+          <p>Fluent in English, German, Russian, and Latvian. Based in Europe, so community coverage lines up with EU and late US Spaces.</p>
+        </article>
+        <article>
+          <h3>Crypto-native payments</h3>
+          <p>USDC, SOL, or EUR. Active across Ethereum, Polygon, Base, Abstract, Cardano, and Bitcoin ecosystems. Starter rates stay transparent; retainers flex with scope.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap block" id="book" aria-labelledby="book-heading">
+      <div class="book">
+        <p class="eyebrow">Book a slot</p>
+        <h2 id="book-heading">DM on X to start</h2>
+        <p>Send the Space date, format (poster, clips, or community), and any brand refs. I reply on X. Discord works too if you already have me there.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://x.com/Kuklands" rel="noopener noreferrer">DM @Kuklands on X</a>
+          <button class="btn btn-ghost" type="button" data-copy="@inguada">Copy Discord @inguada</button>
+        </div>
+        <div class="channels">
+          <div class="channel">
+            <div>
+              <strong>X · primary</strong>
+              <span>@Kuklands — DMs open for bookings</span>
+            </div>
+            <a class="btn btn-primary btn-sm" href="https://x.com/Kuklands" rel="noopener noreferrer">Open X</a>
+          </div>
+          <div class="channel">
+            <div>
+              <strong>Discord</strong>
+              <span>@inguada</span>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" data-copy="@inguada">Copy handle</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p><a href="https://kuklands.github.io/">← Back to kuklands.github.io</a></p>
+      <p>Ingus 🥷 · @Kuklands · Web3 visuals, Space clips, and community growth.</p>
+      <p>YouTube: <a href="https://www.youtube.com/@Kuklands" rel="noopener noreferrer">@Kuklands</a> · <a href="https://www.youtube.com/@keepitdankclips" rel="noopener noreferrer">@keepitdankclips</a></p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-inner">
+      <img id="lightbox-image" alt="">
+      <div class="lightbox-bar">
+        <p id="lightbox-title"></p>
+        <div class="lightbox-nav">
+          <button class="btn btn-ghost btn-sm" type="button" id="lightbox-prev">Prev</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="lightbox-next">Next</button>
+          <button class="btn btn-primary btn-sm" type="button" id="lightbox-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var items = [
+        {
+          src: "assets/say-something-477-web3-adoption.jpg",
+          alt: "Custom 9:16 X Space promo poster for Say Something #477: Web3 Adoption, hosted by @MrGreenity",
+          title: "Say Something #477: Web3 Adoption · @MrGreenity"
+        },
+        {
+          src: "assets/say-something-space.jpg",
+          alt: "Custom 9:16 X Space promo poster for Say Something Space, hosted by @MrGreenity",
+          title: "Say Something Space · @MrGreenity"
+        },
+        {
+          src: "assets/hyperspaces-31.jpg",
+          alt: "Custom X Space promo poster for HyperSpaces #31, hosted by @hyperstrike and co-hosted by @MrGreenity",
+          title: "HyperSpaces #31 · @hyperstrike & @MrGreenity"
+        },
+        {
+          src: "assets/kuklands-zk-short.jpg",
+          alt: "16:9 X promotional visual for @Kuklands Web3 and Zero-Knowledge Shorts",
+          title: "@Kuklands Web3 & Zero-Knowledge Shorts"
+        },
+        {
+          src: "assets/kuklands-youtube-banner.jpg",
+          alt: "Channel banner design for @Kuklands",
+          title: "@Kuklands channel banner"
+        }
+      ];
+
+      var lightbox = document.getElementById("lightbox");
+      var image = document.getElementById("lightbox-image");
+      var title = document.getElementById("lightbox-title");
+      var closeBtn = document.getElementById("lightbox-close");
+      var prevBtn = document.getElementById("lightbox-prev");
+      var nextBtn = document.getElementById("lightbox-next");
+      var toast = document.getElementById("toast");
+      var current = 0;
+      var lastFocus = null;
+      var toastTimer = null;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 1800);
+      }
+
+      function copyText(value) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(value);
+        }
+        return new Promise(function (resolve, reject) {
+          var area = document.createElement("textarea");
+          area.value = value;
+          area.setAttribute("readonly", "");
+          area.style.position = "fixed";
+          area.style.left = "-9999px";
+          document.body.appendChild(area);
+          area.select();
+          try {
+            document.execCommand("copy") ? resolve() : reject();
+          } catch (err) {
+            reject(err);
+          }
+          document.body.removeChild(area);
+        });
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var value = btn.getAttribute("data-copy");
+          copyText(value).then(function () {
+            showToast(value.charAt(0) === "@" ? "Copied " + value : "Copied booking note");
+          }).catch(function () {
+            showToast("Copy failed — select the handle manually");
+          });
+        });
+      });
+
+      function render() {
+        var item = items[current];
+        image.src = item.src;
+        image.alt = item.alt;
+        title.textContent = item.title + "  ·  " + (current + 1) + " / " + items.length;
+      }
+
+      function openLightbox(index) {
+        current = index;
+        lastFocus = document.activeElement;
+        render();
+        lightbox.hidden = false;
+        lightbox.classList.add("open");
+        document.body.style.overflow = "hidden";
+        closeBtn.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        lightbox.hidden = true;
+        document.body.style.overflow = "";
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+
+      function step(delta) {
+        current = (current + delta + items.length) % items.length;
+        render();
+      }
+
+      document.querySelectorAll(".shot").forEach(function (shot) {
+        shot.addEventListener("click", function () {
+          openLightbox(Number(shot.getAttribute("data-index")));
+        });
+      });
+
+      closeBtn.addEventListener("click", closeLightbox);
+      prevBtn.addEventListener("click", function () { step(-1); });
+      nextBtn.addEventListener("click", function () { step(1); });
+
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (!lightbox.classList.contains("open")) return;
+        if (event.key === "Escape") closeLightbox();
+        if (event.key === "ArrowLeft") step(-1);
+        if (event.key === "ArrowRight") step(1);
+      });
+    })();
+  </script>
+</body>
+</html>
